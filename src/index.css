@@ -1,0 +1,28 @@
+/* === Global reset & sizing === */
+:root { --navbar-h: 64px; }
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Keep the background consistent */
+body body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f4f6; /* Light gray background */
+  color: #1f2937; /* Dark gray text */
+}
+
+
+/* Make sure nav always spans full width */
+.navbar { width: 100%; }
+
+/* Optional: keep navbar stuck to the top while scrolling */
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
